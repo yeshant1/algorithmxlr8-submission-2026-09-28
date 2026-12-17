@@ -13,8 +13,17 @@ public class Main {
         }
 
         String str = String.valueOf(x);
-        String reversed = new StringBuilder(str).reverse().toString();
+        int left = 0;
+        int right = str.length()-1;
+        while(left < right){
+            if(str.charAt(left) != str.charAt(right)) {
+                 System.out.println("false"); 
+                 return;
+            }
+            left++;
+            right--;
+        }
 
-        System.out.println(str.equals(reversed));
+        System.out.println("true");
     }
 }
