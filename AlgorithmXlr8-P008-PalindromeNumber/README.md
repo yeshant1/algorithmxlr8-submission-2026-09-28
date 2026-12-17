@@ -12,13 +12,17 @@
 
 Given an integer x, return true if x is a palindrome, and false otherwise.
 
-An integer is a palindrome when it reads the same forward and backward.
+An integer is a palindrome when it reads the same forward and backward when written in decimal. For example, 121 is a palindrome while 123 is not.
 
-- For example, 121 is a palindrome, but 123 is not.
-- Negative numbers are never palindromes, since the minus sign only appears on one side.
-- A number ending in 0 (other than 0 itself) is never a palindrome, since a palindrome cannot start with a leading 0.
+- Negative numbers are never palindromes: -121 reads as 121- from right to left, which is not the same.
+- A number that ends in 0 is a palindrome only when it is 0 itself, because its reverse would start with a 0.
+- Every single-digit number, including 0, is a palindrome.
 
-Read x from standard input, and print true or false to standard output.
+Follow up: Could you solve it without converting the integer to a string?
+
+Input format: A single line containing the integer x.
+
+Output format: Print true if x is a palindrome, otherwise print false.
 
 ## Examples
 
@@ -33,7 +37,7 @@ x = 121
 true
 ```
 
-**Explanation:** 121 reads the same forward and backward.
+**Explanation:** 121 reads as 121 from left to right and from right to left.
 
 ### Example 2
 
@@ -46,7 +50,7 @@ x = -121
 false
 ```
 
-**Explanation:** Reversed, it would read 121-, which is not a valid palindrome.
+**Explanation:** From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.
 
 ### Example 3
 
@@ -59,7 +63,7 @@ x = 10
 false
 ```
 
-**Explanation:** Reversed, it would read 01, which does not equal 10.
+**Explanation:** Reads 01 from right to left. Therefore it is not a palindrome.
 
 ---
 
